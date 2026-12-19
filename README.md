@@ -30,4 +30,3 @@ Transformed raw employee data into meaningful insights using multiple analytics 
 ## Author
 **Bhavana Rajendran**
 
-[GitHub Profile](https://github.com/bhavana-rajendran)
