@@ -1,0 +1,201 @@
+﻿EmployeeID,Age,Gender,Department,JobRole,MonthlyIncome,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,YearsWithCurrManager,OverTime,JobSatisfaction,WorkLifeBalance,BusinessTravel,Attrition
+E001,47,Male,Finance,Finance Manager,7695,11,5,10,1,Yes,3,3,Travel_Rarely,No
+E002,26,Female,Research & Development,Laboratory Technician,5711,1,1,1,1,No,3,2,Travel_Frequently,Yes
+E003,27,Female,Human Resources,Recruiter,5443,7,5,2,0,No,4,3,Travel_Rarely,No
+E004,22,Female,Finance,Financial Analyst,7336,4,3,1,4,No,4,2,Travel_Rarely,No
+E005,43,Male,Sales,Sales Executive,6661,17,16,7,2,No,4,1,Travel_Rarely,No
+E006,36,Male,Finance,Finance Manager,6448,12,1,10,2,Yes,4,4,Travel_Rarely,No
+E007,22,Female,Human Resources,HR Manager,2985,0,0,0,0,Yes,2,3,Travel_Rarely,No
+E008,24,Female,Human Resources,HR Executive,4867,3,3,1,2,No,1,4,Non-Travel,No
+E009,30,Male,Research & Development,Research Director,6901,11,3,5,7,No,3,4,Travel_Rarely,No
+E010,25,Female,Sales,Sales Manager,4211,0,0,0,0,No,3,2,Travel_Rarely,Yes
+E011,27,Female,Research & Development,Research Scientist,4549,3,0,1,2,No,3,4,Travel_Rarely,No
+E012,57,Female,Research & Development,Research Director,7944,20,20,5,16,No,4,2,Travel_Rarely,No
+E013,49,Female,Sales,Sales Manager,5163,8,7,5,4,No,1,1,Travel_Rarely,No
+E014,46,Female,Human Resources,HR Executive,7701,16,1,12,7,Yes,1,2,Travel_Rarely,Yes
+E015,32,Female,Sales,Sales Executive,5216,13,13,8,6,No,2,2,Non-Travel,No
+E016,52,Female,Research & Development,Research Director,7708,18,9,8,17,No,3,2,Travel_Rarely,No
+E017,35,Female,Sales,Sales Executive,6282,14,0,13,8,No,1,2,Travel_Rarely,No
+E018,47,Male,Finance,Financial Analyst,8955,8,0,5,8,Yes,1,1,Travel_Rarely,No
+E019,29,Female,Research & Development,Research Director,7581,11,7,3,7,Yes,3,4,Travel_Frequently,Yes
+E020,38,Female,IT,Software Developer,6377,1,1,1,1,No,1,3,Travel_Rarely,No
+E021,50,Male,Sales,Sales Executive,9351,20,7,5,0,Yes,4,1,Travel_Rarely,Yes
+E022,28,Female,IT,IT Support Specialist,5644,0,0,0,0,No,1,4,Non-Travel,No
+E023,26,Male,Sales,Sales Manager,3463,2,0,0,2,Yes,2,3,Travel_Rarely,Yes
+E024,24,Male,Finance,Accountant,6205,5,4,0,2,No,1,1,Travel_Frequently,No
+E025,47,Female,Research & Development,Research Director,9781,25,24,12,0,No,1,3,Travel_Frequently,No
+E026,28,Female,Human Resources,HR Executive,7385,10,8,8,4,No,2,4,Travel_Rarely,No
+E027,52,Female,Research & Development,Research Scientist,9811,20,12,19,18,No,2,2,Travel_Frequently,No
+E028,42,Female,Research & Development,Research Scientist,5225,6,1,1,6,No,3,4,Travel_Frequently,No
+E029,26,Female,Research & Development,Laboratory Technician,5402,8,1,8,8,Yes,1,2,Non-Travel,Yes
+E030,54,Male,Sales,Sales Executive,4427,1,0,1,1,No,3,4,Non-Travel,No
+E031,55,Female,Sales,Sales Executive,7518,24,5,5,6,No,4,2,Non-Travel,No
+E032,48,Male,IT,IT Support Specialist,6597,2,2,2,2,No,4,2,Travel_Rarely,No
+E033,52,Male,Research & Development,Research Director,6906,8,4,8,7,No,4,2,Travel_Rarely,No
+E034,45,Male,Research & Development,Laboratory Technician,5332,6,2,2,3,No,2,2,Travel_Frequently,No
+E035,58,Male,Research & Development,Research Scientist,8533,20,6,9,11,No,2,3,Travel_Rarely,No
+E036,22,Male,Finance,Accountant,6455,1,1,1,1,Yes,4,4,Travel_Frequently,No
+E037,24,Male,Sales,Sales Manager,4367,6,6,1,5,No,2,4,Travel_Rarely,No
+E038,41,Male,Sales,Sales Representative,6993,14,2,2,1,No,3,2,Travel_Rarely,No
+E039,52,Male,Human Resources,HR Manager,5801,3,3,3,0,Yes,3,1,Travel_Rarely,No
+E040,50,Female,Research & Development,Research Scientist,9382,24,20,19,15,No,2,3,Travel_Rarely,No
+E041,58,Female,Research & Development,Laboratory Technician,5750,3,2,0,2,No,2,4,Travel_Rarely,No
+E042,37,Female,IT,Software Developer,5948,2,0,2,2,Yes,3,2,Travel_Frequently,Yes
+E043,39,Male,Research & Development,Research Director,7708,21,10,6,9,No,3,4,Travel_Frequently,No
+E044,52,Male,Research & Development,Laboratory Technician,9844,22,0,2,15,No,4,1,Travel_Rarely,No
+E045,22,Female,Sales,Sales Manager,4814,4,3,4,0,No,2,3,Travel_Rarely,Yes
+E046,59,Male,IT,IT Support Specialist,7258,6,2,5,1,No,1,4,Non-Travel,No
+E047,54,Male,Sales,Sales Executive,4205,3,0,2,2,No,3,3,Travel_Rarely,No
+E048,24,Female,Research & Development,Laboratory Technician,6347,4,2,4,3,Yes,3,1,Travel_Rarely,No
+E049,49,Male,Sales,Sales Executive,8095,20,3,7,20,No,3,4,Travel_Frequently,No
+E050,37,Male,Research & Development,Research Scientist,7061,11,6,8,3,No,3,1,Non-Travel,No
+E051,39,Male,Sales,Sales Representative,8082,20,5,1,6,No,4,3,Travel_Rarely,No
+E052,45,Male,Human Resources,HR Executive,5074,8,8,0,2,No,2,1,Travel_Rarely,No
+E053,49,Male,Human Resources,HR Manager,9717,16,5,4,13,No,1,2,Travel_Rarely,No
+E054,26,Female,IT,Data Analyst,6673,8,7,4,6,No,3,1,Non-Travel,No
+E055,25,Female,IT,IT Support Specialist,5431,6,0,0,1,No,2,1,Travel_Frequently,Yes
+E056,37,Female,IT,Software Developer,6770,7,5,1,1,Yes,3,3,Travel_Rarely,No
+E057,51,Female,Finance,Finance Manager,6450,3,2,3,1,No,2,1,Travel_Rarely,Yes
+E058,57,Female,IT,Data Analyst,11943,26,25,15,5,No,4,3,Travel_Rarely,No
+E059,24,Female,Research & Development,Research Director,4330,3,1,3,0,Yes,1,4,Travel_Rarely,Yes
+E060,49,Male,Human Resources,HR Manager,6678,13,0,1,3,No,1,4,Non-Travel,No
+E061,51,Male,Research & Development,Laboratory Technician,10631,20,11,18,7,No,2,2,Travel_Frequently,No
+E062,25,Male,Human Resources,HR Executive,5516,6,2,2,4,No,2,3,Travel_Rarely,No
+E063,46,Female,Research & Development,Laboratory Technician,5336,8,1,2,0,No,3,2,Travel_Rarely,Yes
+E064,42,Female,Finance,Finance Manager,8627,15,11,15,12,No,3,4,Travel_Rarely,No
+E065,59,Male,IT,IT Support Specialist,7810,2,0,1,2,No,3,3,Travel_Rarely,No
+E066,59,Male,Finance,Finance Manager,8731,20,13,7,0,Yes,1,3,Travel_Frequently,No
+E067,39,Male,Research & Development,Research Scientist,6066,1,1,1,0,No,3,4,Travel_Rarely,Yes
+E068,35,Female,Sales,Sales Manager,3225,1,1,1,1,No,3,1,Travel_Rarely,No
+E069,22,Female,Human Resources,HR Manager,4199,1,1,0,0,No,2,3,Travel_Rarely,No
+E070,37,Male,Sales,Sales Representative,6980,17,9,6,14,Yes,4,3,Travel_Rarely,No
+E071,56,Female,Sales,Sales Representative,7136,18,6,8,13,No,3,4,Travel_Rarely,No
+E072,55,Female,IT,Software Developer,9083,18,13,11,1,No,2,1,Travel_Rarely,No
+E073,23,Male,Sales,Sales Manager,4364,1,0,1,1,No,2,2,Travel_Rarely,No
+E074,36,Female,IT,IT Support Specialist,7426,4,2,1,4,No,4,4,Travel_Rarely,No
+E075,32,Male,Research & Development,Research Scientist,5409,2,0,1,2,Yes,1,3,Travel_Rarely,No
+E076,44,Female,IT,Data Analyst,9951,18,4,15,12,No,4,2,Travel_Frequently,Yes
+E077,47,Female,Research & Development,Research Scientist,7611,25,11,3,0,No,3,1,Travel_Rarely,Yes
+E078,52,Male,Research & Development,Research Scientist,5761,8,0,0,7,No,1,4,Travel_Rarely,No
+E079,33,Male,Research & Development,Research Scientist,4465,2,0,0,0,No,1,1,Travel_Rarely,No
+E080,39,Male,Finance,Accountant,8009,18,10,4,4,Yes,2,4,Travel_Frequently,Yes
+E081,34,Female,Sales,Sales Executive,5890,8,4,7,6,Yes,3,1,Travel_Rarely,Yes
+E082,27,Female,Sales,Sales Representative,2706,1,1,1,0,No,1,1,Travel_Rarely,Yes
+E083,55,Female,Sales,Sales Representative,10363,24,19,24,21,Yes,1,4,Travel_Rarely,No
+E084,26,Male,IT,Software Developer,7026,2,1,2,0,Yes,3,3,Travel_Rarely,Yes
+E085,22,Female,Sales,Sales Manager,4969,3,0,2,2,No,2,3,Travel_Rarely,No
+E086,47,Male,Sales,Sales Executive,7368,18,1,3,15,No,3,2,Travel_Rarely,No
+E087,44,Female,IT,IT Support Specialist,5234,2,2,1,1,No,1,2,Travel_Rarely,No
+E088,28,Male,IT,IT Support Specialist,6035,0,0,0,0,No,1,1,Travel_Rarely,No
+E089,51,Male,Research & Development,Research Director,8152,18,10,13,14,No,3,3,Travel_Rarely,No
+E090,21,Male,Research & Development,Research Scientist,5625,1,0,1,0,No,3,2,Travel_Rarely,No
+E091,57,Female,Sales,Sales Manager,8366,23,23,21,5,No,1,4,Travel_Rarely,No
+E092,41,Male,Finance,Finance Manager,6955,12,10,12,7,Yes,4,4,Travel_Rarely,Yes
+E093,39,Male,Finance,Finance Manager,5516,0,0,0,0,No,4,2,Travel_Rarely,No
+E094,43,Female,Human Resources,HR Manager,8017,15,6,6,0,No,3,3,Travel_Rarely,No
+E095,36,Female,Sales,Sales Executive,5047,5,4,0,2,No,3,1,Travel_Rarely,No
+E096,60,Female,Sales,Sales Executive,4192,5,2,3,0,Yes,2,1,Travel_Rarely,No
+E097,47,Male,Sales,Sales Manager,6132,6,1,0,2,No,2,4,Travel_Frequently,No
+E098,37,Male,Sales,Sales Manager,3810,2,2,0,0,Yes,3,4,Travel_Rarely,No
+E099,27,Female,Sales,Sales Manager,4730,1,1,0,1,No,3,2,Travel_Rarely,No
+E100,45,Male,Sales,Sales Executive,7731,25,10,3,6,Yes,4,2,Travel_Rarely,Yes
+E101,37,Male,Sales,Sales Representative,8487,17,12,2,15,No,3,2,Travel_Rarely,No
+E102,23,Female,IT,Software Developer,7272,5,0,4,1,No,3,2,Travel_Rarely,No
+E103,26,Female,IT,Data Analyst,6530,0,0,0,0,No,2,1,Non-Travel,Yes
+E104,31,Female,Sales,Sales Manager,4239,2,2,0,0,No,1,2,Travel_Frequently,Yes
+E105,53,Female,IT,Software Developer,8959,20,7,9,17,No,1,3,Travel_Rarely,No
+E106,52,Male,Finance,Financial Analyst,8627,17,14,14,3,No,3,2,Travel_Rarely,No
+E107,36,Female,Sales,Sales Representative,6195,8,7,1,3,No,1,2,Travel_Rarely,No
+E108,50,Female,Human Resources,HR Manager,8222,17,10,1,8,No,3,2,Non-Travel,No
+E109,32,Male,Research & Development,Laboratory Technician,8323,13,10,10,3,No,4,4,Travel_Rarely,No
+E110,35,Female,Research & Development,Research Scientist,8026,16,9,2,12,No,3,4,Travel_Rarely,No
+E111,31,Male,Research & Development,Laboratory Technician,5720,1,1,0,0,No,3,3,Travel_Rarely,No
+E112,28,Female,IT,IT Support Specialist,7997,8,2,8,6,Yes,4,2,Travel_Frequently,No
+E113,59,Male,Sales,Sales Executive,6715,14,8,10,11,No,4,3,Travel_Rarely,No
+E114,60,Female,Finance,Accountant,8845,14,0,8,6,No,4,3,Travel_Rarely,No
+E115,49,Male,Research & Development,Research Director,8028,13,6,8,11,Yes,2,2,Travel_Rarely,No
+E116,60,Male,Finance,Accountant,7050,6,5,0,3,No,3,1,Travel_Rarely,No
+E117,32,Female,Research & Development,Research Scientist,4775,3,2,3,1,Yes,4,2,Travel_Rarely,No
+E118,54,Female,Finance,Finance Manager,9667,16,1,1,6,No,2,1,Travel_Frequently,No
+E119,46,Male,IT,IT Support Specialist,5812,1,1,0,1,Yes,4,2,Travel_Rarely,Yes
+E120,54,Male,Research & Development,Research Scientist,8643,13,7,3,7,No,4,3,Travel_Rarely,No
+E121,33,Male,IT,IT Support Specialist,5912,5,1,2,1,Yes,2,2,Travel_Frequently,No
+E122,54,Male,Research & Development,Research Scientist,7091,10,3,2,8,No,1,2,Non-Travel,No
+E123,33,Female,Sales,Sales Representative,5427,8,2,0,4,Yes,1,1,Travel_Frequently,Yes
+E124,47,Female,Sales,Sales Manager,3963,0,0,0,0,No,1,2,Travel_Rarely,No
+E125,24,Female,Finance,Finance Manager,4232,4,1,1,3,No,3,4,Travel_Rarely,No
+E126,59,Male,Finance,Finance Manager,6305,3,3,0,1,Yes,1,1,Travel_Rarely,No
+E127,26,Female,Research & Development,Laboratory Technician,5571,8,3,1,7,No,4,4,Travel_Rarely,No
+E128,21,Female,Finance,Financial Analyst,5632,2,2,1,1,No,4,2,Travel_Rarely,No
+E129,40,Female,Research & Development,Research Director,6475,5,4,0,4,No,1,2,Travel_Rarely,No
+E130,54,Female,Finance,Accountant,6331,1,0,0,0,No,1,4,Travel_Rarely,No
+E131,39,Male,IT,Data Analyst,9136,10,0,3,2,No,2,1,Travel_Rarely,Yes
+E132,41,Female,Research & Development,Laboratory Technician,5128,4,0,0,3,No,4,2,Travel_Rarely,No
+E133,31,Female,Sales,Sales Executive,4155,11,10,0,11,Yes,4,1,Travel_Frequently,Yes
+E134,25,Female,Finance,Accountant,7335,6,4,3,1,Yes,4,1,Travel_Rarely,No
+E135,44,Female,Sales,Sales Manager,8274,21,21,7,10,No,2,4,Travel_Rarely,No
+E136,29,Male,Research & Development,Laboratory Technician,5082,2,2,0,2,No,4,3,Travel_Frequently,No
+E137,46,Female,IT,Software Developer,9691,19,7,15,6,No,4,3,Travel_Rarely,No
+E138,23,Male,Research & Development,Laboratory Technician,6276,2,1,0,0,No,1,4,Travel_Rarely,No
+E139,51,Male,IT,Software Developer,10342,26,25,4,16,No,4,1,Travel_Rarely,No
+E140,45,Female,Sales,Sales Manager,2426,1,1,1,1,Yes,3,2,Non-Travel,No
+E141,39,Female,Finance,Financial Analyst,8804,20,6,18,18,No,4,3,Travel_Rarely,No
+E142,30,Female,Research & Development,Laboratory Technician,7408,12,0,12,10,Yes,4,4,Travel_Rarely,No
+E143,25,Female,Research & Development,Research Director,5067,1,1,1,1,No,4,2,Travel_Rarely,Yes
+E144,23,Male,IT,Software Developer,4843,1,1,0,1,Yes,4,4,Travel_Rarely,No
+E145,27,Female,Research & Development,Research Director,6348,7,4,1,0,No,4,3,Travel_Rarely,No
+E146,41,Male,Sales,Sales Executive,8752,22,4,9,5,No,4,1,Travel_Rarely,No
+E147,46,Female,Research & Development,Laboratory Technician,6160,9,0,2,5,No,2,4,Travel_Frequently,No
+E148,33,Female,Sales,Sales Manager,7139,14,11,12,13,Yes,1,1,Travel_Rarely,No
+E149,57,Female,Research & Development,Research Director,9319,21,9,21,1,No,2,2,Non-Travel,No
+E150,26,Female,IT,IT Support Specialist,7058,6,3,5,0,No,4,2,Travel_Rarely,No
+E151,42,Female,IT,IT Support Specialist,5323,5,5,2,4,No,2,2,Non-Travel,No
+E152,43,Female,Sales,Sales Executive,8215,20,15,9,4,No,4,1,Travel_Rarely,No
+E153,60,Female,Research & Development,Laboratory Technician,7817,17,16,15,17,Yes,3,1,Travel_Rarely,Yes
+E154,31,Female,IT,Software Developer,5848,7,5,5,6,No,1,4,Non-Travel,No
+E155,34,Male,Sales,Sales Executive,5631,6,3,4,6,No,2,4,Travel_Rarely,No
+E156,27,Male,Finance,Finance Manager,5483,4,4,1,3,Yes,3,3,Travel_Rarely,Yes
+E157,40,Female,Research & Development,Research Director,9304,21,9,6,21,No,3,2,Travel_Rarely,No
+E158,45,Male,Human Resources,HR Manager,4387,1,1,1,0,No,2,2,Travel_Rarely,No
+E159,46,Male,Research & Development,Laboratory Technician,8226,12,8,2,11,No,2,2,Travel_Rarely,No
+E160,46,Female,Research & Development,Research Scientist,7389,21,8,11,1,No,3,3,Travel_Rarely,No
+E161,28,Female,Finance,Finance Manager,7495,2,2,2,0,Yes,1,4,Travel_Rarely,Yes
+E162,50,Female,IT,Software Developer,9895,20,3,14,17,No,1,4,Travel_Rarely,No
+E163,33,Male,Human Resources,HR Manager,7480,13,9,2,0,No,1,4,Travel_Frequently,No
+E164,34,Female,Sales,Sales Executive,5241,6,1,1,1,No,2,3,Travel_Rarely,No
+E165,31,Male,Research & Development,Research Scientist,8000,9,3,8,3,Yes,3,4,Travel_Frequently,No
+E166,39,Male,IT,Software Developer,9418,13,6,12,11,No,4,2,Travel_Rarely,Yes
+E167,40,Female,Research & Development,Research Director,7674,10,6,8,6,No,4,1,Travel_Frequently,No
+E168,25,Male,IT,Software Developer,7047,7,1,2,1,Yes,2,4,Travel_Rarely,No
+E169,43,Male,Sales,Sales Executive,4534,5,1,4,0,No,4,2,Travel_Rarely,No
+E170,60,Female,IT,IT Support Specialist,6413,7,7,7,6,No,1,4,Travel_Rarely,No
+E171,59,Female,Research & Development,Laboratory Technician,8571,26,11,18,6,No,3,4,Non-Travel,No
+E172,35,Female,Human Resources,Recruiter,6927,17,15,0,3,No,1,3,Travel_Rarely,No
+E173,50,Male,Sales,Sales Representative,4263,4,0,2,2,No,3,4,Travel_Rarely,No
+E174,30,Female,Research & Development,Research Scientist,8498,12,0,3,12,No,3,4,Travel_Rarely,No
+E175,28,Female,Research & Development,Laboratory Technician,5521,2,2,0,2,No,3,2,Travel_Frequently,Yes
+E176,58,Female,Research & Development,Research Scientist,6321,6,2,5,4,Yes,2,1,Travel_Frequently,No
+E177,29,Female,IT,Software Developer,5612,2,2,0,0,Yes,4,4,Travel_Rarely,No
+E178,27,Female,Finance,Accountant,5895,9,1,7,9,No,2,1,Travel_Rarely,No
+E179,50,Female,Sales,Sales Manager,8255,26,6,8,13,No,3,3,Travel_Rarely,No
+E180,32,Female,Finance,Finance Manager,8076,10,2,5,8,No,1,2,Travel_Rarely,No
+E181,60,Male,Human Resources,HR Manager,7813,17,8,1,17,Yes,3,2,Travel_Rarely,No
+E182,40,Male,IT,Software Developer,9928,20,16,6,5,No,4,1,Travel_Rarely,No
+E183,21,Male,Finance,Finance Manager,6003,1,1,1,0,Yes,2,2,Travel_Frequently,Yes
+E184,35,Female,Sales,Sales Manager,5415,13,7,3,7,No,4,3,Travel_Rarely,No
+E185,52,Male,Sales,Sales Representative,6393,11,0,4,11,No,1,3,Travel_Rarely,No
+E186,33,Female,Human Resources,HR Manager,4938,3,0,3,3,No,4,4,Travel_Frequently,No
+E187,57,Female,Research & Development,Laboratory Technician,10890,22,3,6,4,Yes,1,1,Travel_Rarely,Yes
+E188,50,Female,IT,Software Developer,8507,15,1,12,0,No,3,2,Travel_Rarely,No
+E189,38,Female,Research & Development,Research Director,5835,1,0,0,1,Yes,2,1,Travel_Rarely,Yes
+E190,56,Male,IT,IT Support Specialist,5802,2,2,2,0,Yes,2,2,Travel_Rarely,Yes
+E191,43,Male,Human Resources,HR Executive,5060,7,4,3,4,No,4,1,Non-Travel,No
+E192,23,Male,Research & Development,Research Director,5153,2,1,0,2,No,1,4,Travel_Rarely,No
+E193,39,Male,Human Resources,Recruiter,7928,15,14,14,7,No,3,3,Travel_Rarely,No
+E194,34,Male,IT,Data Analyst,8353,8,5,4,8,No,4,3,Travel_Rarely,No
+E195,21,Male,Finance,Financial Analyst,5561,2,2,2,0,No,4,1,Travel_Rarely,No
+E196,33,Female,Human Resources,HR Manager,5615,6,2,5,1,No,1,4,Travel_Rarely,No
+E197,60,Male,Research & Development,Research Scientist,7255,9,2,6,2,No,4,4,Travel_Frequently,No
+E198,33,Male,IT,Software Developer,7942,3,1,2,2,No,4,4,Travel_Rarely,No
+E199,57,Male,Research & Development,Laboratory Technician,5147,1,0,1,1,No,1,3,Travel_Rarely,No
+E200,42,Female,Research & Development,Research Scientist,5769,3,1,0,2,No,4,1,Travel_Rarely,No
